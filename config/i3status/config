@@ -1,0 +1,75 @@
+# i3status configuration file.
+# Translated from Waybar JSON layout.
+
+general {
+    output_format = "i3bar"
+    colors = true
+    interval = 5
+}
+
+# Consolidated modules sequentially in order: left -> center -> right
+# Note: "hyprland/workspaces" is omitted here because i3bar/swaybar draws workspaces automatically.
+
+# From group/speckalecks
+order += "cpu_usage"
+order += "memory"
+order += "disk /"
+order += "cpu_temperature 0"
+
+# From group/datetime (Workspaces sit natively between these in i3bar/swaybar depending on bar layout)
+order += "tztime time"
+order += "tztime date"
+
+# From group/blue
+order += "wireless _first_"
+order += "ethernet _first_"
+
+# From group/poo
+order += "battery 0"
+order += "battery 1"
+
+cpu_usage {
+    format = "CPU: %usage"
+}
+
+memory {
+    format = "RAM: %percentage_used"
+}
+
+disk "/" {
+    format = "DISK: %avail"
+}
+
+cpu_temperature 0 {
+    format = "TEMP: %degrees °C"
+    path = "/sys/devices/platform/coretemp.0/hwmon/hwmon*/temp1_input"
+}
+
+tztime time {
+    format = "%I:%M"
+}
+
+tztime date {
+    format = "%Y/%m/%d"
+}
+
+wireless _first_ {
+    format_up = "WIFI: %essid (%ip)"
+    format_down = "WIFI: down"
+}
+
+ethernet _first_ {
+    format_up = "ETH: %ip"
+    format_down = "ETH: down"
+}
+
+battery 0 {
+    format = "BAT0: %percentage"
+    path = "/sys/class/power_supply/BAT0/uevent"
+}
+
+battery 1 {
+    format = "BAT1: %percentage"
+    path = "/sys/class/power_supply/BAT1/uevent"
+}
+

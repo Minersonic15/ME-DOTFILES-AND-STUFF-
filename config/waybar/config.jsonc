@@ -1,0 +1,71 @@
+{
+    "layer": "top",
+    "position": "top",
+    "margin-top": 8,
+    "margin-left": 10,
+    "margin-right": 10,
+    "height": 35,
+    "modules-left": ["group/speckalecks"],
+    "modules-center": ["group/datetime"],
+    "modules-right": ["group/blue", "group/poo"],
+
+    "group/speckalecks": {
+        "id": "speckalecks",
+        "orientation": "horizontal",
+        "modules": [
+            "cpu",
+            "memory",
+            "disk",
+            "temperature",
+            "Battery"
+        ]
+    },
+
+    "group/datetime": {
+        "id": "datetime",
+        "orientation": "horizontal",
+        "modules": [
+            "clock#time",
+            "hyprland/workspaces",
+            "clock#date"
+        ]
+    },
+
+    "group/blue": {
+        "id": "blue",
+        "orientation": "horizontal",
+        "modules": [
+            "network",
+            "bluetooth"
+        ]
+    },
+
+    "group/poo": {
+        "id": "poo",
+        "orientation": "horizontal",
+        "modules": [
+            "backlight",
+            "battery#int",
+            "battery#ext"
+           
+        ]
+    },
+    "battery#int": {
+    "bat": "BAT0",
+    "format": "{capacity}%"
+},
+
+"battery#ext": {
+    "bat": "BAT1",
+    "format": "{capacity}%"
+},
+
+    "clock#time": {
+        "format": "{:%I:%M}"
+    },
+
+    "clock#date": {
+        "format": "{:%Y/%m/%d}"
+    }
+}
+

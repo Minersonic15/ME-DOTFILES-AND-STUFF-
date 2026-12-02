@@ -1,0 +1,49 @@
+window#waybar {
+    background-color: transparent;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+window#waybar .modules-left,
+window#waybar .modules-center,
+window#waybar .modules-right {
+    background-color: transparent;
+}
+
+#speckalecks,
+#datetime,
+#blue,
+#poo {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 4px 16px;
+    margin: 4px;
+    border-radius: 20px; 
+}
+
+#speckalecks label,
+#datetime label,
+#blue label,
+#poo label,
+#speckalecks button,
+#datetime button,
+#blue button,
+#poo button {
+    background: transparent;
+    background-image: none;
+    box-shadow: none;
+    text-shadow: none;
+    color: #000000;
+    padding: 0px 4px;
+    margin: 0;
+    border: none;
+}
+
+#datetime button {
+    padding: 0px 6px;
+}
+
+#datetime button.active {
+    font-weight: bold;
+}
+

@@ -1,0 +1,34 @@
+[window]
+
+dynamic_padding = true
+opacity = 0.9
+
+[font]
+size = 9
+
+[colors]
+primary = { background = "#320000", foreground = "#FFFF00" }
+
+cursor = { text = "#00FFFF", cursor = "#FF00FF" }
+
+[colors.normal]
+black   = "#000000"
+red     = "#FF0000"
+#red   = "#000000"
+green   = "#00FF00"
+yellow  = "#FFFF00"
+blue    = "#0000FF"
+magenta = "#FF00FF"
+cyan    = "#00FFFF"
+white   = "#FFFFFF"
+
+[colors.bright]
+black   = "#383838"
+red     = "#C80000"
+#red   = "#383838"
+green   = "#00C800"
+yellow  = "#C8C800"
+blue    = "#0000C8"
+magenta = "#C800C8"
+cyan    = "#00C8C8"
+white   = "#C8C8C8"

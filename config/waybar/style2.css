@@ -1,0 +1,35 @@
+window#waybar {
+    background-color: transparent;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+/* Force the pills to render with highest priority */
+#group-speckalecks,
+#group-datetime,
+#group-blue,
+#group-poo {
+    background-color: rgba(255, 255, 255, 0.4);
+    color: #000000;
+    padding: 4px 12px;
+    margin: 4px;
+    border-radius: 16px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#cpu,
+#memory,
+#disk,
+#temperature,
+#network,
+#bluetooth,
+#battery,
+#backlight,
+#clock#time,
+#clock#date {
+    background: transparent;
+    padding: 0px 6px;
+    margin: 0;
+}
+

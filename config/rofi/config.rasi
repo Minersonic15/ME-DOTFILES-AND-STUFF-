@@ -1,0 +1,126 @@
+configuration {
+    modi: "drun,window";
+    font: "JetBrains Mono 12";
+    show-icons: false;
+    drun-display-format: "{name}";
+    location: 6;
+    disable-history: false;
+    sidebar-mode: true;
+}
+
+* {
+    background-color:   transparent;
+    text-color:         #FFFFFF;
+}
+
+window {
+    background-color:   rgba(0, 0, 0, 0.7);
+    border:             2px;
+    border-color:       #FFFFFF;
+    width:              100%;
+    padding:            16px;
+}
+
+mainbox {
+    spacing:            12px;
+    children:           [ inputbar, mode-switcher, listview ];
+}
+
+inputbar {
+    border:             2px;
+    border-color:       #FFFFFF;
+    padding:            8px;
+    children:           [ prompt, entry ];
+    background-color:   transparent;
+}
+
+prompt {
+    margin:             0px 8px 0px 0px;
+    text-color:         #FFFFFF;
+    background-color:   transparent;
+}
+
+entry {
+    placeholder:        "";
+    text-color:         #FFFFFF;
+    background-color:   transparent;
+}
+
+listview {
+    fixed-height:       true;
+    lines:              8;
+    spacing:            4px;
+    scrollbar:          false;
+    border:             0px;
+    background-color:   transparent;
+}
+
+element {
+    padding:            6px;
+    background-color:   transparent;
+}
+
+/* Force text and icons inside items to stop reverting to cream */
+element-text, element-icon {
+    background-color:   transparent;
+    text-color:         inherit;
+}
+
+element normal.normal {
+    background-color:   transparent;
+    text-color:         #FFFFFF;
+}
+element normal.urgent {
+    background-color:   transparent;
+    text-color:         #FFFFFF;
+}
+element normal.active {
+    background-color:   transparent;
+    text-color:         #FFFFFF;
+}
+
+element selected.normal {
+    background-color:   #FFFFFF;
+    text-color:         #000000;
+}
+element selected.urgent {
+    background-color:   #FFFFFF;
+    text-color:         #000000;
+}
+element selected.active {
+    background-color:   #FFFFFF;
+    text-color:         #000000;
+}
+
+element alternate.normal {
+    background-color:   transparent;
+    text-color:         #FFFFFF;
+}
+element alternate.urgent {
+    background-color:   transparent;
+    text-color:         #FFFFFF;
+}
+element alternate.active {
+    background-color:   transparent;
+    text-color:         #FFFFFF;
+}
+
+mode-switcher {
+    spacing:            8px;
+    background-color:   transparent;
+}
+
+button {
+    padding:            4px;
+    border:             2px;
+    border-color:       #FFFFFF;
+    background-color:   transparent;
+    text-color:         #FFFFFF;
+}
+
+button selected {
+    background-color:   #FFFFFF;
+    text-color:         #000000;
+    border-color:       #FFFFFF;
+}
+
